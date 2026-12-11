@@ -9,9 +9,15 @@
   "icons": [
     {
       "src": "/assets/brand/olune-app-icon.png",
-      "sizes": "any",
+      "sizes": "1254x1254",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/brand/olune-mark.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
     }
   ]
 }

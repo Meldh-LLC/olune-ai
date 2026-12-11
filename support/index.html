@@ -5,110 +5,86 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support | Olune</title>
   <meta name="description" content="Contact Meldh for Olune support, response reports, privacy requests, and purchase issues.">
-  <meta name="theme-color" content="#f4eee1">
+  <meta name="theme-color" content="#f8f4ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141c30" media="(prefers-color-scheme: dark)">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://olune.ai/support/">
   <link rel="icon" href="/assets/brand/olune-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/site.css">
+  <meta property="og:site_name" content="Olune">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Support | Olune">
+  <meta property="og:description" content="Contact Meldh for Olune support, response reports, privacy requests, and purchase issues.">
+  <meta property="og:url" content="https://olune.ai/support/">
+  <meta property="og:image" content="https://olune.ai/assets/brand/olune-social.png">
+  <meta property="og:image:alt" content="Olune. A private place to think.">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to Main Content</a>
-  <header class="site-header site-header--paper">
-    <nav class="nav-shell" aria-label="Primary navigation">
-      <a class="brand" href="/" aria-label="Olune home">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-name">Olune</span>
-      </a>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="top">
+    <nav class="wrap nav" aria-label="Primary">
+      <a class="brand" href="/" aria-label="Olune home"><img src="/assets/brand/olune-mark.svg" width="38" height="38" alt="">Olune</a>
       <div class="nav-links">
-        <a href="/">Product</a>
+        <a href="/#experience">How it works</a>
         <a href="/privacy/">Privacy</a>
         <a href="/support/" aria-current="page">Support</a>
       </div>
     </nav>
   </header>
 
-  <main class="legal-main support-main" id="main">
-    <section class="legal-hero support-hero">
-      <div class="legal-shell">
-        <p class="eyebrow">Olune</p>
-        <h1 class="legal-title">Support</h1>
-        <p class="legal-lede">
-          Email <a href="mailto:support@meldh.com?subject=Olune%20Support">support@meldh.com</a>
-          for app problems, privacy requests, or purchase issues.
-        </p>
-      </div>
-    </section>
-
-    <div class="legal-shell legal-body support-body">
-      <p>
-        Include your platform, Olune version, and a short description. Share private
-        conversation text only when it is needed to explain the issue.
-      </p>
-
-      <div class="support-grid">
-        <section class="support-card">
-          <h2>Report a Response</h2>
-          <p>
-            Tap Report below an Olune response. Review and edit the response, choose a
-            reason, and add an optional note. Send Report submits only those reviewed
-            fields and limited app/model information to reports@meldh.com. It does not
-            attach your question, history, Journal, email address, or device identity.
-          </p>
-        </section>
-        <section class="support-card">
-          <h2>Privacy and Local Data</h2>
-          <p>
-            Meldh cannot see local app data. Delete conversations and Journal entries
-            in Olune, or remove the app to delete its remaining local data. Email us
-            about information you previously sent to Meldh.
-          </p>
-        </section>
-        <section class="support-card">
-          <h2>App Store Purchases</h2>
-          <p>
-            Apple or Google handles billing, receipts, and refund requests under its
-            store policy and applicable law. Use the purchase history or support
-            options in the store that processed the transaction.
-          </p>
-        </section>
-      </div>
-
-      <h2>Before Olune Is Released</h2>
-      <p>
-        Olune is in development. Store links, supported-device guidance, and
-        release troubleshooting will be added here after they have been verified.
-      </p>
-
-      <h2>Urgent Help</h2>
-      <p>
-        Support email is not an emergency service. If someone may be in immediate
-        danger, contact local emergency services. Additional crisis resources are in
-        the <a href="/disclaimer/">Disclaimer</a>.
-      </p>
-
-      <nav class="legal-nav" aria-label="Legal pages">
-        <a href="/privacy/">Privacy Policy</a>
-        <a href="/terms/">Terms of Use</a>
-        <a href="/disclaimer/">Disclaimer</a>
-      </nav>
+  <main id="main" tabindex="-1">
+    <div class="wrap page-title">
+      <p class="label">Olune</p>
+      <h1>Support</h1>
+      <p class="lead">Email <a href="mailto:support@meldh.com">support@meldh.com</a> for help with Olune or a privacy request.</p>
+      <p>For an app problem, include your device, Olune version and what happened. Leave out private writing and account credentials.</p>
+      <p class="quiet">For urgent help, <a href="/disclaimer/#urgent-help">find crisis resources</a>. Support email is not an emergency service.</p>
+    </div>
+    <div class="wrap support-list">
+      <section id="availability">
+        <h2>Availability</h2>
+        <div>
+          <p>Olune is in development for Android. We’ll post <a href="/#availability">release and device information</a> when it’s confirmed. An iOS version is planned for later.</p>
+        </div>
+      </section>
+      <section id="report">
+        <h2>Report a response</h2>
+        <div>
+          <p>In a conversation, open <strong>More</strong> on the response and choose <strong>Report This Response</strong>. In Perspectives, choose <strong>Report This Response</strong> directly.</p>
+          <p>Review the text, remove private details, choose a reason and add a note if you wish. <strong>Hide Here</strong> keeps a local record and sends nothing.</p>
+          <p><strong>Send Report</strong> sends the reviewed response, reason and optional note, along with app and model information, a random report ID and the reporting protocol version. It doesn’t attach your original question, history, Journal or email address. <a href="/privacy/#reports-you-choose-to-make">See how reports are handled</a>.</p>
+        </div>
+      </section>
+      <section id="local-data">
+        <h2>Privacy and deletion</h2>
+        <div>
+          <p>Delete local conversations and Journal entries in Olune. Meldh can’t remove material stored only on your device. Copies saved or shared outside the app are separate.</p>
+          <p>For a report or other information you sent to Meldh, <a href="/privacy/#request-data-deletion">request data deletion</a>. Include the report ID if you have it.</p>
+        </div>
+      </section>
+      <section id="purchases">
+        <h2>Purchases</h2>
+        <div>
+          <p>For billing and receipts, check your Google Play purchase history. For refunds, see <a href="https://support.google.com/googleplay/answer/2479637">Google Play’s refund policy</a>. If an unlocked feature isn’t working in Olune, email us about the feature.</p>
+          <p><a href="/terms/#purchases">Read the purchase terms</a>.</p>
+        </div>
+      </section>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-shell">
-      <div>
-        <a class="brand footer-brand" href="/">
-          <span class="brand-mark" aria-hidden="true"></span>
-          <span class="brand-name">Olune</span>
-        </a>
-        <p class="footer-note">Made by <a href="https://meldh.com/">Meldh LLC</a>.</p>
+  <footer class="site-footer night">
+    <div class="wrap">
+      <div class="footer-row">
+        <a class="brand" href="/" aria-label="Olune home"><img src="/assets/brand/olune-mark.svg" width="34" height="34" alt="">Olune</a>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="/privacy/">Privacy policy</a>
+          <a href="/terms/">Terms of use</a>
+          <a href="/disclaimer/">Disclaimer</a>
+          <a href="/support/" aria-current="page">Support</a>
+          <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </nav>
       </div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="/">Product</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms</a>
-        <a href="/disclaimer/">Disclaimer</a>
-      </nav>
+      <p>Made by <a href="https://meldh.com/">Meldh LLC</a>. Olune supports reflection and does not provide professional advice.</p>
     </div>
   </footer>
 </body>
